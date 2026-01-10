@@ -1,5 +1,5 @@
 🌍 WoOx Travel Website (Frontend Project)
-📌 Project Description
+
 
 WoOx Travel is a frontend travel website designed to showcase popular travel destinations.
 The project is inspired by a modern travel UI and focuses on layout design, navigation, and user experience using core frontend technologies.
